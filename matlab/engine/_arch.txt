@@ -1,0 +1,4 @@
+glnxa64
+/usr/local/MATLAB/R2025a/bin/glnxa64
+/home/boujuan/Coding/matlab-mcp-server/matlab/engine/glnxa64
+/usr/local/MATLAB/R2025a/extern/bin/glnxa64
