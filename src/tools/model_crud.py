@@ -78,7 +78,10 @@ class SimulinkModelCRUD:
     async def list_models(self) -> Dict[str, Any]:
         """List all available models in workspace"""
         try:
-            model_files = list(self.workspace_dir.glob("*.slx"))
+            # Find both .slx (newer) and .mdl (older) model files
+            slx_files = list(self.workspace_dir.glob("*.slx"))
+            mdl_files = list(self.workspace_dir.glob("*.mdl"))
+            model_files = slx_files + mdl_files
             models = [{"name": f.stem, "path": str(f)} for f in model_files]
 
             # Also get currently loaded models

@@ -3,3 +3,5 @@
 **/__pycache__/**/*
 *.pyc
 workspace/*
+matlab/__pycache__/*
+.mcp.json
